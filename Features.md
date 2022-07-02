@@ -12,8 +12,9 @@ FlyBnB is a clone of AirBnB, an American company that operates an online marketp
 * Users can edit their listing(s)
 * Users can delete their listing(s)
 
-## Bookings (logged in users)
-* Users can get their created bookings
-* Users can post new bookings
-* Users can edit their booking's details
-* Users can delete a booking
+## Reviews (logged in users)
+* Users can view all reviews of a given listing
+* Users can create reviews
+* Users can delete reviews
+
+
