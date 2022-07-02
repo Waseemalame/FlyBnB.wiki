@@ -13,11 +13,11 @@
         },
         optionalOrderedList: []
     }
-    bookings: {
-        bookingId: {
-            bookingData,
-            user: {userData of user that booked}.
-            spot: {spotData for the booking}
+    reviews: {
+        reviewId: {
+            reviewData,
+            user: {userData of user that created review}.
+            listing: {listingData for the review}
         },
         optionalOrderedList: []
     }
